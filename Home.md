@@ -16,12 +16,9 @@ An example validation rule utilizes this REST service to iterate over iRODS coll
 
 Here is an example output when two data objects are annotated, one with an invalid term:
 
-`
+```Shell
 test1@ubuntu:~/workspace/rule_workbench$ irule -F validate_data_object_ontologies.r
 Metadata validation report
 /fedZone1/home/rods/hive/libmsiCurlGetObj.cpp has uri http://purl.org/astronomy/uat#TT888 that is not in a valid ontology
+```
 
-
-
-
-`
